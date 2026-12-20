@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="vespera-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191E2B"/>
+      <stop offset="100%" stop-color="#0E1117"/>
+    </linearGradient>
+    <linearGradient id="vespera-prism" x1="24" y1="24" x2="104" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9B8CF8"/>
+      <stop offset="52%" stop-color="#6CC4F8"/>
+      <stop offset="100%" stop-color="#7AD9A8"/>
+    </linearGradient>
+    <linearGradient id="vespera-facet" x1="64" y1="28" x2="96" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C990F2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#9B8CF8" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#vespera-bg)" stroke="#2D3548" stroke-width="2"/>
+  <path d="M28 36L64 98L100 36H81L64 67L47 36H28Z" fill="url(#vespera-prism)"/>
+  <path d="M64 67L81 36H100L64 98V67Z" fill="url(#vespera-facet)"/>
+  <circle cx="64" cy="30" r="6" fill="#EBC07A"/>
+</svg>

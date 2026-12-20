@@ -1,0 +1,99 @@
+{
+  "name": "vespera-theme",
+  "displayName": "Vespera Theme & Icons",
+  "description": "A refined twilight dark & crisp daylight VS Code color theme paired with original geometric file icons and curated typography.",
+  "version": "1.0.0",
+  "publisher": "your-publisher-id",
+  "license": "MIT",
+  "icon": "assets/branding/icon.png",
+  "galleryBanner": {
+    "color": "#12151C",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/my-premium-vscode-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/my-premium-vscode-extension/issues"
+  },
+  "homepage": "https://github.com/your-username/my-premium-vscode-extension#readme",
+  "categories": [
+    "Themes",
+    "Icon Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "light theme",
+    "icon theme",
+    "file icons",
+    "folder icons",
+    "minimal",
+    "modern",
+    "typography",
+    "vespera"
+  ],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./out/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "themes": [
+      {
+        "id": "vespera-dark",
+        "label": "Vespera Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/my-premium-dark-color-theme.json"
+      },
+      {
+        "id": "vespera-light",
+        "label": "Vespera Light",
+        "uiTheme": "vs",
+        "path": "./themes/my-premium-light-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "vespera-icons",
+        "label": "Vespera Icons",
+        "path": "./icons/file-icons.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "vespera.applyRecommendedSettings",
+        "title": "Apply Recommended Typography & Theme Settings",
+        "category": "Vespera"
+      },
+      {
+        "command": "vespera.openFontGuide",
+        "title": "Open Font & Typography Guide",
+        "category": "Vespera"
+      },
+      {
+        "command": "vespera.openColorPalette",
+        "title": "Open Design System Color Palette",
+        "category": "Vespera"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run check",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "build": "node scripts/build.js",
+    "validate:icons": "node scripts/validate-icons.js",
+    "validate:theme": "node scripts/validate-theme.js",
+    "check": "npm run compile && npm run validate:theme && npm run validate:icons",
+    "package": "npx @vscode/vsce package --no-dependencies",
+    "publish": "npx @vscode/vsce publish --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.2.0",
+    "typescript": "^5.6.0"
+  }
+}
